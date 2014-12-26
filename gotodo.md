@@ -7,3 +7,7 @@ don't alloc on concrete/interface cmp: https://github.com/golang/go/issues/9370
 New vet checks
 ----
 unkeyed struct literals: https://github.com/golang/go/issues/9421
+
+vet perf
+----
+fewer import syscalls: https://github.com/golang/go/issues/8284
