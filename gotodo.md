@@ -12,10 +12,6 @@ vet perf
 ----
 fewer import syscalls: https://github.com/golang/go/issues/8284
 
-gofmt
------
-comment moves across semicolons during formatting: https://github.com/golang/go/issues/9460
-
 codereview
 ----
 fix "fixes" commit messages: 9273
