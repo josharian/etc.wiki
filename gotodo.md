@@ -2,7 +2,7 @@ Go issues I might want to work on:
 
 Compiler, linker, runtime
 ----
-* allocauto sorting, using gc types info to make better reuse of temporaries and reduce number of distinct gc stack maps
+* merge temporaries more aggressively: https://github.com/golang/go/issues/8740
 
 New vet checks
 ----
