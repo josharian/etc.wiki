@@ -14,4 +14,4 @@ fewer import syscalls: https://github.com/golang/go/issues/8284
 
 codereview
 ----
-fix "fixes" commit messages: 9273
+fix "fixes" commit messages: https://github.com/golang/go/issues/9273
