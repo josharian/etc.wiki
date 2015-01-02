@@ -4,4 +4,4 @@
 
 ---
 
-specialize -- see also https://github.com/ncw/gotemplate
+specialize -- see also https://github.com/ncw/gotemplate and https://clipperhouse.github.io/gen/
