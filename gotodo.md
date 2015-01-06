@@ -4,6 +4,7 @@
 * review: git checkout-index --temp bug: https://github.com/golang/go/issues/9476
 * vet: tabs in structtags: https://github.com/golang/go/issues/9500
 * runtime: GC pauses with large maps: https://github.com/golang/go/issues/9477
+* cmd/gc: assigning a variable in a closure doesn't count as using it: https://github.com/golang/go/issues/3059
 
 ---
 
