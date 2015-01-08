@@ -27,6 +27,16 @@ for i, x := range a {
 ```
 See also https://codereview.appspot.com/133320043/
 
+---
+
+Auto-discover what tests and benchmarks need to be run for:
+
+* a code change. Use test coverage to map from lines to tests. Look at lines changed (vcs?). Generate test/benchmark list. 
+* a compiler change. Generate objdumps of all code, look at functions changed, use test coverage to map to test/benchmark list.
+
+---
+
+If we unroll benchmark inner loops, does the random fluctuation due to code movement go down? If so, could have go test automatically unroll most benchmarks. (Switch on b.N to handle small b.N. For unrollable b.N, change for loop bound to `b.N / unroll`, and use unroll number blocks `{ /* test code */}`.  
 
 ---
 
