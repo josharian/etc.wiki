@@ -7,6 +7,27 @@
 * runtime: GC pauses with large maps: https://github.com/golang/go/issues/9477
 * cmd/gc: assigning a variable in a closure doesn't count as using it: https://github.com/golang/go/issues/3059
 
+----
+
+Remove some range checks. 
+
+* If index expr is `e % n` (`e` unsigned) or `e & mask` or `e >> n` (`e` unsigned), use the knowledge that the index is bounded to prevent some range checks. Question: Does this happen anywhere useful? I thought it would in the `integer` method in `fmt`, but the `digits` string there is passed in, so the length is not known at compile time. TODO: Write a quick `go/types` program that looks for cases in which this would be used.
+
+* Use the boundedness of an index in a range loop:
+
+```go
+// a's type is array, slice, or string
+// x is optional
+for i, x := range a {
+	// body does not assign new values to i
+	// body does not assign new values to a
+	// expressions containing a[i] are rewritten to use *hp instead
+        // iff the 'a' in 'range a' and the 'a' in 'a[i]' are the same, side-effect-free expression (samesafeexpr)
+}
+```
+See also https://codereview.appspot.com/133320043/
+
+
 ---
 
 specialize -- see also https://github.com/ncw/gotemplate and https://clipperhouse.github.io/gen/
