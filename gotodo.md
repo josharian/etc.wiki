@@ -42,3 +42,11 @@ If we unroll benchmark inner loops, does the random fluctuation due to code move
 ---
 
 specialize -- see also https://github.com/ncw/gotemplate and https://clipperhouse.github.io/gen/
+
+---
+
+Maybe someday revive my fights against checknils and issue 7316?
+
+* https://codereview.appspot.com/121000044/
+* https://codereview.appspot.com/114630043/
+* https://codereview.appspot.com/96720043/
