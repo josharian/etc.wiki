@@ -42,6 +42,7 @@ If we unroll benchmark inner loops, does the random fluctuation due to code move
 ---
 
 specialize -- see also https://github.com/ncw/gotemplate and https://clipperhouse.github.io/gen/
+And https://docs.google.com/document/d/1vrAy9gMpMoS3uaVphB32uVXX4pi-HnNjkMEgyAHX4N4
 
 ---
 
