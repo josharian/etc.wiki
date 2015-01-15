@@ -51,3 +51,9 @@ Maybe someday revive my fights against checknils and issue 7316?
 * https://codereview.appspot.com/121000044/
 * https://codereview.appspot.com/114630043/
 * https://codereview.appspot.com/96720043/
+
+---
+
+Optimize bare select clause
+
+Avoid comparison to true, just use if/else chain. Should enable dead code removal for constant cases. Take care of init statements, fallthrough 
