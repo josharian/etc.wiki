@@ -59,6 +59,3 @@ Finish bool value CL, move to pgen, figure out why it makes math.Nextafter faste
 Make 5g generate better code--reenable peephole optimization, figure out type mismatches on stack (like 6g, 8g)
 
 Make iOS gofmt app
-
-
-Avoid comparison to true, just use if/else chain. Should enable dead code removal for constant cases. Take care of init statements, fallthrough 
