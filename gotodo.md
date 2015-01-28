@@ -59,3 +59,5 @@ Finish bool value CL, move to pgen, figure out why it makes math.Nextafter faste
 Make 5g generate better code--reenable peephole optimization, figure out type mismatches on stack (like 6g, 8g)
 
 Make iOS gofmt app
+
+Issue 9350
