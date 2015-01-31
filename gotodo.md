@@ -10,6 +10,12 @@
 
 ----
 
+Special case inlining of functions that just return an expression -- substitute the expression without temporary variables, etc. cf https://github.com/golang/go/issues/4397
+
+
+----
+
+
 Remove some range checks. 
 
 * If index expr is `e % n` (`e` unsigned) or `e & mask` or `e >> n` (`e` unsigned), use the knowledge that the index is bounded to prevent some range checks. Question: Does this happen anywhere useful? I thought it would in the `integer` method in `fmt`, but the `digits` string there is passed in, so the length is not known at compile time. TODO: Write a quick `go/types` program that looks for cases in which this would be used.
