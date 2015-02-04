@@ -7,6 +7,8 @@
 * runtime: GC pauses with large maps: https://github.com/golang/go/issues/9477
 * cmd/gc: assigning a variable in a closure doesn't count as using it: https://github.com/golang/go/issues/3059
 * vet: bad assembly function names: https://github.com/golang/go/issues/9548
+* multifile support + tests in playground
+* new iotest readers
 
 ----
 
