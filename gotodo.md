@@ -9,6 +9,7 @@
 * vet: bad assembly function names: https://github.com/golang/go/issues/9548
 * multifile support + tests in playground
 * new iotest readers
+* gofmt arrays: 8974
 
 ----
 
