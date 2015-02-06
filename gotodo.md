@@ -10,6 +10,7 @@
 * multifile support + tests in playground
 * new iotest readers
 * gofmt arrays: 8974
+* godoc src weirdness https://github.com/golang/go/issues/9726
 
 ----
 
