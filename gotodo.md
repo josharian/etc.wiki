@@ -1,7 +1,6 @@
 * cmd/gc: merge temporaries more aggressively: https://github.com/golang/go/issues/8740
 * tools/cmd/vet: unkeyed struct literals: https://github.com/golang/go/issues/9421
 * review: fix "fixes" commit messages: https://github.com/golang/go/issues/9273
-* review: git checkout-index --temp bug: https://github.com/golang/go/issues/9476
 * review: enforce newline and blank line after subject: https://github.com/golang/go/issues/9522
 * try to revive hopscotch hash maps?
 * cmd/gc: assigning a variable in a closure doesn't count as using it: https://github.com/golang/go/issues/3059
