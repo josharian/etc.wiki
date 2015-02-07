@@ -8,6 +8,8 @@
 * gofmt arrays: 8974
 * godoc src weirdness https://github.com/golang/go/issues/9726
 * Playground vet issue 7597
+* intern strings: https://github.com/golang/go/issues/5160
+
 
 ----
 
