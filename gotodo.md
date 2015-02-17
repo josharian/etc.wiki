@@ -1,3 +1,6 @@
+* use dedicated zero register in componentgen: https://github.com/golang/go/issues/9855
+
+
 * cmd/gc: merge temporaries more aggressively: https://github.com/golang/go/issues/8740
 * try to revive hopscotch hash maps?
 * multifile support + tests in playground
