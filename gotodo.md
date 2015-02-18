@@ -1,6 +1,7 @@
 * use dedicated zero register in componentgen: https://github.com/golang/go/issues/9855
 
 * go/doc: Unnecessary empty line in type description (#9868)
+* cmd/gc: introduce CTINT64 https://github.com/golang/go/issues/4617
 
 * cmd/gc: merge temporaries more aggressively: https://github.com/golang/go/issues/8740
 * try to revive hopscotch hash maps?
