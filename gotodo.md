@@ -1,5 +1,7 @@
 * use dedicated zero register in componentgen: https://github.com/golang/go/issues/9855 (cf https://go-review.googlesource.com/4930)
 
+* cmd/gc: better generated type equality code: https://github.com/golang/go/issues/9930
+
 * go/doc: Unnecessary empty line in type description (#9868)
 * cmd/gc: introduce CTINT64 https://github.com/golang/go/issues/4617
 * go/doc: unexported error type shown https://github.com/golang/go/issues/9860
