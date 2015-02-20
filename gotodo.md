@@ -5,7 +5,7 @@
 * go/doc: Unnecessary empty line in type description (#9868)
 * cmd/gc: introduce CTINT64 https://github.com/golang/go/issues/4617
 * go/doc: unexported error type shown https://github.com/golang/go/issues/9860
-
+* tools/imports: added import in wrong place: https://github.com/golang/go/issues/9940
 * cmd/gc: merge temporaries more aggressively: https://github.com/golang/go/issues/8740
 * try to revive hopscotch hash maps?
 * multifile support + tests in playground
