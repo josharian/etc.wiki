@@ -15,6 +15,8 @@
 * vet support in playground: https://github.com/golang/go/issues/7597
 * intern strings: https://github.com/golang/go/issues/5160
 
+* play with [intsets](http://godoc.org/golang.org/x/tools/container/intsets), maybe use in newgc
+
 ----
 
 Special case inlining of functions that just return an expression -- substitute the expression without temporary variables, etc. cf https://github.com/golang/go/issues/4397
