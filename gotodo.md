@@ -14,7 +14,7 @@
 * godoc src weirdness: https://github.com/golang/go/issues/9726
 * vet support in playground: https://github.com/golang/go/issues/7597
 * intern strings: https://github.com/golang/go/issues/5160
-
+* git-codereview subject format: https://github.com/golang/go/issues/9958
 * play with [intsets](http://godoc.org/golang.org/x/tools/container/intsets), maybe use in newgc
 
 ----
