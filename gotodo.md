@@ -19,6 +19,13 @@
 
 ----
 
+eg
+
+* support `...` expansion: https://github.com/golang/go/issues/10142
+* multiple refactorings in a single template: https://github.com/golang/go/issues/10143
+
+----
+
 Special case inlining of functions that just return an expression -- substitute the expression without temporary variables, etc. cf https://github.com/golang/go/issues/4397
 
 ----
