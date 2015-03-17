@@ -17,6 +17,8 @@
 * git-codereview subject format: https://github.com/golang/go/issues/9958
 * play with [intsets](http://godoc.org/golang.org/x/tools/container/intsets), maybe use in newgc
 
+
+
 ----
 
 eg
@@ -26,7 +28,7 @@ eg
 
 ---
 
-yacc: use `node.Format`
+string eq, cmp: asm eqstring for arm64, add pointer equality tests to cmpstring everywhere, add asm cmpstring for architectures for which it is missing
 
 ----
 
