@@ -18,6 +18,10 @@
 * play with [intsets](http://godoc.org/golang.org/x/tools/container/intsets), maybe use in newgc
 
 
+* https://github.com/golang/go/issues/8618
+* https://github.com/golang/go/issues/10007
+* https://github.com/golang/go/issues/8893
+* https://github.com/golang/go/issues/10199
 
 ----
 
