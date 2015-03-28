@@ -21,6 +21,7 @@
 * https://github.com/golang/go/issues/8618
 * https://github.com/golang/go/issues/10007
 * https://github.com/golang/go/issues/8893
+* https://github.com/golang/go/issues/10194
 * https://github.com/golang/go/issues/10199
 
 ----
