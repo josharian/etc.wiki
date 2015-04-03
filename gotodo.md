@@ -142,3 +142,6 @@ $1,gclocals·3280bececceccd33cb74587feedb1f9f+0(SB)
 0x0058 00088 (8125.go:8) MOVW R1,8(R0)
 0x005c 00092 (8125.go:9) B ,0(R14)
 ```
+
+
+other interesting single instructions? cf. https://go-review.googlesource.com/#/c/8356/. Maybe rotate instructions on x86?
