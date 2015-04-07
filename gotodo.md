@@ -17,6 +17,15 @@
 * gofmt arrays: 8974
 * godoc src weirdness https://github.com/golang/go/issues/9726
 
+# goimports
+
+* https://github.com/golang/go/issues/9197
+* https://github.com/golang/go/issues/8655
+* https://github.com/golang/go/issues/8637
+* https://github.com/golang/go/issues/8149
+* https://github.com/golang/go/issues/10339
+* https://github.com/golang/go/issues/10337
+
 # Tools
 
 * cmd/vet: unkeyed struct literals: https://github.com/golang/go/issues/9421
@@ -61,4 +70,3 @@ Maybe someday revive my fights against checknils and issue 7316?
 * https://codereview.appspot.com/96720043/
 
 ---
-
