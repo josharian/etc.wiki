@@ -6,6 +6,7 @@
 * Special case inlining of functions that just return an expression -- substitute the expression without temporary variables, etc. cf https://github.com/golang/go/issues/4397
 * Make 5g generate better code--reenable peephole optimization, figure out type mismatches on stack (like 6g, 8g) (or maybe contribute to SSA project instead?)
 * optimize x-x to 0: https://github.com/golang/go/issues/9350
+* Conditional ops: https://github.com/golang/go/issues/10382
 
 # Runtime
 
